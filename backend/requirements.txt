@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-Cors
+celery
+redis
+marshmallow
+python-dotenv
+PyJWT
+werkzeug
+requests
+pytest
